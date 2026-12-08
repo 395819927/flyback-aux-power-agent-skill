@@ -1,0 +1,25 @@
+# 仓库文件属性：统一换行与二进制处理
+* text=auto
+
+*.md   text eol=lf
+*.txt  text eol=lf
+*.py   text eol=lf
+*.sh   text eol=lf
+*.js   text eol=lf
+*.mjs  text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.xlsx binary
+*.xls  binary
+*.zip  binary
+*.7z   binary
+*.rar  binary
+*.mp4  binary
+*.mov  binary
